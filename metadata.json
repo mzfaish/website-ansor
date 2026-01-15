@@ -1,0 +1,5 @@
+{
+  "name": "AnsorHub - SI-Ansor",
+  "description": "Sistem Informasi Manajemen Anggota GP Ansor modern dengan fitur registrasi, kartu anggota digital, pengelolaan iuran, dan asisten cerdas berbasis AI Gemini.",
+  "requestFramePermissions": []
+}
